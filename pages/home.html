@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/all.min.css" />
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <title>Home</title>
+</head>
+<body >
+
+    <h1 class="text-white loggedin"></h1>   
+    <br>
+    <button class="btn btn-danger">Log out</button>
+    <script>
+        var loggedin = document.querySelector(".loggedin");
+        var logOut= document.querySelector(".btn")
+        var name = localStorage.getItem("loggedInUser");
+
+        // Handle if no name found
+        if (name) {
+            loggedin.innerHTML = `Welcome ${name}`;
+        } else {
+            loggedin.innerHTML = `Welcome guest`;
+        }
+        logOut.addEventListener("click",function(){
+            window.location.href = "../index.html";
+            localStorage.removeItem("loggedInUser");
+ 
+
+        })
+    </script>
+
+    <script src="../Script/all.min.js"></script>
+    <script src="../Script/bootstrap.bundle.min.js"></script>
+</body>
+</html>

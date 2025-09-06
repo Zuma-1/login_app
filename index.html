@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <title>Log In App</title>
+</head>
+<body>
+    <div class="container text-center text-info">
+        <div class="shadow py-5 text-center text-info mx-auto">
+            <h1 class="py-2">Smart Login System</h1>
+
+            <div class="form-floating mb-3 mx-auto w-50">
+                <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" />
+                <label for="floatingInput">Email address</label>
+            </div>
+
+            <div class="form-floating mb-3 mx-auto w-50">
+                <input type="password" class="form-control" id="floatingPassword" placeholder="Password" />
+                <label for="floatingPassword">Password</label>
+            </div>
+
+            <div class="form-floating mx-auto w-50 d-none inputDiv">
+                <input type="text" class="form-control" placeholder="Enter your Name" id="floatingTextarea" />
+                <label for="floatingTextarea">Enter your Name</label>
+            </div>
+
+            <button class="btn border border-1 border-black add-btn fw-bolder my-4 text-white d-none addUser">
+                Sign Up
+            </button>
+            <button class="btn border border-1 border-black log-btn fw-bolder my-4 text-white logInBtn">
+                Log In
+            </button>
+            <p class="bg-success added"></p>
+
+            <h3 class="text-white">
+                Don’t have an account?
+                <a class="btn text-decoration-none text-white fw-bolder" id="signUp">Sign Up</a>
+            </h3>
+        </div>
+    </div>
+
+    <script src="./Script/all.min.js"></script>
+    <script src="./Script/bootstrap.bundle.min.js"></script>
+    <script src="./Script/main.js"></script>
+</body>
+</html>
